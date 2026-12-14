@@ -1,0 +1,18 @@
+{
+  "fill": { "solid": "extended-srgb:0.825,0.865,0.925,1.000" },
+  "groups": [
+    {
+      "layers": [
+        {
+          "name": "PinCalc",
+          "image-name": "PinCalc.png",
+          "position": { "scale": 0.98, "translation-in-points": [3, -8] },
+          "glass": false
+        }
+      ],
+      "shadow": { "kind": "neutral", "opacity": 0 },
+      "specular": false
+    }
+  ],
+  "supported-platforms": { "squares": ["macOS"] }
+}
