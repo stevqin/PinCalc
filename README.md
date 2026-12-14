@@ -6,9 +6,30 @@
 
 ## 安装
 
-从 [GitHub Releases](https://github.com/stevqin/PinCalc/releases/latest) 下载 Apple Silicon 版 ZIP，解压后将 PinCalc.app 拖入「应用程序」。适用于搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac。
+适用于搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。可以在苹果菜单  →「关于本机」查看芯片和系统版本。安装全程可用鼠标完成。
 
-v0.1.0 使用本地签名，尚未经过 Apple 公证。如果首次打开时提示无法验证开发者，请先确认下载来源，再参阅[苹果的首次打开说明](https://support.apple.com/zh-cn/102445)。
+1. 打开 [PinCalc 发布页](https://github.com/stevqin/PinCalc/releases/latest)，展开 **Assets**，下载文件名以 `macos-arm64.zip` 结尾的安装包。`Source code` 是给开发者用的源码。
+2. 在访达的「下载」中双击 ZIP 解压，将 **PinCalc.app** 拖到「应用程序」，再从「应用程序」双击打开。
+
+### 首次打开时提示「无法验证开发者」怎么办？
+
+v0.1.0 采用本地签名，尚未经过 Apple 公证。如果你确认安装包来自上面的项目发布页，可按以下步骤单独允许 PinCalc 运行。
+
+1. 先从「应用程序」双击一次 **PinCalc**。如果 macOS 拦截启动，关闭提示并保留 App。
+2. 打开苹果菜单  →「系统设置」→「隐私与安全性」，向下滚动到「安全性」，找到提到 **PinCalc** 的提示，点「仍要打开」。
+3. 按系统提示验证身份，在确认框中点「打开」。之后双击 PinCalc 即可启动。
+
+**找不到「仍要打开」？** 这个按钮通常只在尝试打开后的一小时内显示。再双击一次 PinCalc，然后回到「隐私与安全性」查看。公司管理的 Mac 可能需要联系 IT。若提示「将损坏你的电脑」或文件已损坏，请停止打开并重新核对下载来源。[Apple 官方说明（附设置截图）](https://support.apple.com/zh-cn/102445)
+
+## 模式截图
+
+点击窗口左上角的模式名称即可切换。点击下方图片可查看原图。
+
+| 标准 · 宽窗口并排查看历史 | 科学 · 函数与角度单位 |
+| --- | --- |
+| [![标准计算及右侧历史记录](docs/screenshots/standard.png)](docs/screenshots/standard.png) | [![科学计算键盘](docs/screenshots/science.png)](docs/screenshots/science.png) |
+| **进制转换 · 四种进制联动** | **IP 地址转换 · IPv4 与子网计算** |
+| [![进制转换和位运算键盘](docs/screenshots/radix.png)](docs/screenshots/radix.png) | [![IPv4 二进制地址、掩码和广播地址](docs/screenshots/ipv4.png)](docs/screenshots/ipv4.png) |
 
 ## 功能
 
